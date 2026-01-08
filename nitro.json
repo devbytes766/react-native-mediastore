@@ -1,0 +1,17 @@
+{
+  "cxxNamespace": ["mediastore"],
+  "ios": {
+    "iosModuleName": "Mediastore"
+  },
+  "android": {
+    "androidNamespace": ["mediastore"],
+    "androidCxxLibName": "mediastore"
+  },
+  "autolinking": {
+    "Mediastore": {
+      "swift": "Mediastore",
+      "kotlin": "Mediastore"
+    }
+  },
+  "ignorePaths": ["node_modules"]
+}
